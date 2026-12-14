@@ -1,0 +1,870 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
+<title id="title">Moghees Bajwa</title>
+<desc id="desc">A browser window showing Moghees Bajwa's page: software engineer in Frankfurt who builds things with AI. A request types itself into a prompt bar and the page restyles to match: paper, midnight, newspaper, berry and terminal, in a loop.</desc>
+<style>
+.mono{font-family:ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace}
+.sans{font-family:system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+.look{opacity:0;animation:show 15.0s linear infinite}
+.t0{opacity:1}
+@keyframes show{0%,20.000%{opacity:1}22.333%,97.667%{opacity:0}100%{opacity:1}}
+@keyframes press{0%,14.667%{transform:scale(1)}15.333%{transform:scale(.93)}16.333%,100%{transform:scale(1)}}
+.caret{animation:blink 1s steps(1) infinite}
+@keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+.twinkle{animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
+.shimmer{animation:shimmer 2.4s ease-in-out infinite}
+@keyframes shimmer{0%,100%{opacity:.45}50%{opacity:.85}}
+.float{animation:float 4s linear infinite}
+@keyframes float{0%{transform:translateY(30px) scale(1);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(-90px) scale(1);opacity:0}}
+.log{opacity:0;animation:log 15.0s infinite}
+@keyframes log{0%{opacity:0}1%,20.000%{opacity:1}20.067%,100%{opacity:0}}
+.type0{transform:translateX(192px);animation:type0 15.0s infinite;animation-delay:-0.0s}@keyframes type0{0%,6.000%{transform:translateX(0);animation-timing-function:steps(16,end)}11.867%,23.333%{transform:translateX(192px)}23.467%,100%{transform:translateX(0)}}.press0{transform-origin:658px 481px;animation:press 15.0s infinite;animation-delay:-0.0s}.t0{animation-delay:-0.0s}.type1{transform:translateX(348px);animation:type1 15.0s infinite;animation-delay:-12.0s}@keyframes type1{0%,6.000%{transform:translateX(0);animation-timing-function:steps(29,end)}16.633%,23.333%{transform:translateX(348px)}23.467%,100%{transform:translateX(0)}}.press1{transform-origin:658px 481px;animation:press 15.0s infinite;animation-delay:-12.0s}.t1{animation-delay:-12.0s}.type2{transform:translateX(192px);animation:type2 15.0s infinite;animation-delay:-9.0s}@keyframes type2{0%,6.000%{transform:translateX(0);animation-timing-function:steps(16,end)}11.867%,23.333%{transform:translateX(192px)}23.467%,100%{transform:translateX(0)}}.press2{transform-origin:658px 481px;animation:press 15.0s infinite;animation-delay:-9.0s}.t2{animation-delay:-9.0s}.type3{transform:translateX(132px);animation:type3 15.0s infinite;animation-delay:-6.0s}@keyframes type3{0%,6.000%{transform:translateX(0);animation-timing-function:steps(11,end)}10.033%,23.333%{transform:translateX(132px)}23.467%,100%{transform:translateX(0)}}.press3{transform-origin:658px 481px;animation:press 15.0s infinite;animation-delay:-6.0s}.t3{animation-delay:-6.0s}.type4{transform:translateX(228px);animation:type4 15.0s infinite;animation-delay:-3.0s}@keyframes type4{0%,6.000%{transform:translateX(0);animation-timing-function:steps(19,end)}12.967%,23.333%{transform:translateX(228px)}23.467%,100%{transform:translateX(0)}}.press4{transform-origin:658px 481px;animation:press 15.0s infinite;animation-delay:-3.0s}.t4{animation-delay:-3.0s}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="win"><rect x="24" y="20" width="1152" height="580" rx="20"/></clipPath>
+<clipPath id="typeclip"><rect x="138" y="460" width="440" height="42"/></clipPath>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#e3e6ee" stop-opacity=".9"/></linearGradient>
+<radialGradient id="moonglow"><stop offset=".6" stop-color="#9db4ff" stop-opacity=".14"/><stop offset="1" stop-color="#9db4ff" stop-opacity="0"/></radialGradient>
+<mask id="crescent"><rect x="900" y="160" width="180" height="180" fill="#fff"/><circle cx="1018" cy="228" r="58" fill="#000"/></mask>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#7dff9e" opacity=".05"/></pattern>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".22"/></filter>
+</defs>
+<rect x="24" y="20" width="1152" height="580" rx="20" fill="#fff" filter="url(#shadow)"/>
+<g class="look t0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" clip-path="url(#win)">
+<rect x="24" y="20" width="1152" height="580" fill="#ffffff"/>
+<rect x="24" y="20" width="1152" height="52" fill="#f4f4f5"/>
+<rect x="24" y="72" width="1152" height="1" fill="#e4e4e8"/>
+<circle cx="56" cy="46" r="6.5" fill="#ff5f57"/>
+<circle cx="78" cy="46" r="6.5" fill="#febc2e"/>
+<circle cx="100" cy="46" r="6.5" fill="#28c840"/>
+<rect x="450" y="32" width="300" height="28" rx="14" fill="#ffffff" opacity="0.75"/>
+<text class="sans" x="600" y="51" text-anchor="middle" font-size="14" fill="#77777e">moghees.vercel.app</text>
+<line x1="760" y1="352" x2="928" y2="330" stroke="#c4c7d0" stroke-width="4" stroke-linecap="round"/>
+<polygon class="shimmer" style="animation-delay:0.00s" points="1004,322 1004,325 1150,318 1150,300" fill="#ff5e5e" opacity="0.7"/>
+<polygon class="shimmer" style="animation-delay:0.25s" points="1004,325 1004,328 1150,336 1150,318" fill="#ffa24a" opacity="0.7"/>
+<polygon class="shimmer" style="animation-delay:0.50s" points="1004,328 1004,331 1150,354 1150,336" fill="#ffd84a" opacity="0.7"/>
+<polygon class="shimmer" style="animation-delay:0.75s" points="1004,331 1004,334 1150,372 1150,354" fill="#5fd38a" opacity="0.7"/>
+<polygon class="shimmer" style="animation-delay:1.00s" points="1004,334 1004,337 1150,390 1150,372" fill="#4ea8ff" opacity="0.7"/>
+<polygon class="shimmer" style="animation-delay:1.25s" points="1004,337 1004,340 1150,408 1150,390" fill="#8a6bff" opacity="0.7"/>
+<polygon points="960,206 1056,386 864,386" fill="url(#glass)" stroke="#d5d8e0" stroke-width="2"/>
+<polygon points="960,206 990,262 930,262" fill="#ffffff" opacity="0.7"/>
+<text x="84" y="132" font-size="14" font-weight="600" letter-spacing="2" fill="#909097">MOGHEES BAJWA</text>
+<text x="81" y="220" font-size="70" font-weight="650" letter-spacing="-0.025em" fill="#111113">Hi, I’m Moghees.</text>
+<text x="84" y="272" font-size="24" fill="#55555c">Software engineer in Frankfurt. I build things</text>
+<text x="84" y="306" font-size="24" fill="#55555c">with AI: games, films, tools, and this page,</text>
+<text x="84" y="340" font-size="24" fill="#55555c">which redesigns itself when you ask.</text>
+<rect x="84.0" y="384" width="77.0" height="34" rx="17" fill="#111113" stroke="#111113" stroke-width="1.5"/>
+<text x="122.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#ffffff">Paper</text>
+<rect x="171.0" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#e4e4e8" stroke-width="1.5"/>
+<text x="223.6" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#55555c">Midnight</text>
+<rect x="286.2" y="384" width="114.6" height="34" rx="17" fill="none" stroke="#e4e4e8" stroke-width="1.5"/>
+<text x="343.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#55555c">Newspaper</text>
+<rect x="410.8" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#e4e4e8" stroke-width="1.5"/>
+<text x="449.3" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#55555c">Berry</text>
+<rect x="497.8" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#e4e4e8" stroke-width="1.5"/>
+<text x="550.4" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#55555c">Terminal</text>
+<rect x="84" y="452" width="650" height="58" rx="29.0" fill="#f4f4f5" stroke="#e4e4e8" stroke-width="1.5"/>
+<path transform="translate(114 481.0)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#111113"/>
+<g clip-path="url(#typeclip)">
+<text class="mono" x="142" y="488" font-size="20" fill="#111113">make it midnight</text>
+<g class="type0">
+<rect x="142" y="464" width="198.0" height="34" fill="#f4f4f5"/>
+<rect class="caret" x="142" y="467" width="2" height="28" fill="#111113"/>
+</g></g>
+<g class="press0"><rect x="594" y="460" width="128" height="42" rx="21" fill="#111113"/>
+<text x="658" y="486" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Restyle</text></g>
+<text x="84" y="566" font-size="14" fill="#909097">This is how my portfolio works. Try it at moghees.vercel.app</text>
+</g>
+<g class="look t1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" clip-path="url(#win)">
+<rect x="24" y="20" width="1152" height="580" fill="#0b0d14"/>
+<rect x="24" y="20" width="1152" height="52" fill="#131724"/>
+<rect x="24" y="72" width="1152" height="1" fill="#252a3b"/>
+<circle cx="56" cy="46" r="6.5" fill="#ff5f57"/>
+<circle cx="78" cy="46" r="6.5" fill="#febc2e"/>
+<circle cx="100" cy="46" r="6.5" fill="#28c840"/>
+<rect x="450" y="32" width="300" height="28" rx="14" fill="#0b0d14" opacity="0.75"/>
+<text class="sans" x="600" y="51" text-anchor="middle" font-size="14" fill="#7d849b">moghees.vercel.app</text>
+<circle class="twinkle" style="animation-delay:0.22s" cx="876" cy="162" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.73s" cx="965" cy="270" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.21s" cx="830" cy="129" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.37s" cx="778" cy="300" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.73s" cx="834" cy="402" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.67s" cx="907" cy="578" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.35s" cx="796" cy="297" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.31s" cx="870" cy="497" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.64s" cx="980" cy="181" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.49s" cx="766" cy="116" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.76s" cx="963" cy="478" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.10s" cx="930" cy="237" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.49s" cx="843" cy="376" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.94s" cx="884" cy="312" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.46s" cx="790" cy="297" r="1.4" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.29s" cx="945" cy="106" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.02s" cx="981" cy="527" r="1.4" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.21s" cx="887" cy="336" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.18s" cx="779" cy="222" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.85s" cx="1035" cy="412" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.82s" cx="902" cy="423" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.18s" cx="889" cy="394" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.19s" cx="1063" cy="151" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.35s" cx="1125" cy="336" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.59s" cx="971" cy="531" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.05s" cx="857" cy="295" r="1.4" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.53s" cx="900" cy="202" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.49s" cx="837" cy="204" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.26s" cx="817" cy="228" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.07s" cx="895" cy="371" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.37s" cx="957" cy="397" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.18s" cx="1106" cy="566" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.19s" cx="908" cy="138" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.33s" cx="768" cy="191" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.45s" cx="992" cy="138" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.21s" cx="783" cy="269" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.87s" cx="827" cy="276" r="1.4" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.55s" cx="993" cy="325" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.94s" cx="1157" cy="321" r="1.8" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.44s" cx="801" cy="464" r="1.4" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.85s" cx="1031" cy="346" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.74s" cx="962" cy="160" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.09s" cx="1058" cy="236" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:1.07s" cx="850" cy="271" r="1" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:0.99s" cx="834" cy="359" r="2.2" fill="#dfe5ff"/>
+<circle class="twinkle" style="animation-delay:2.42s" cx="834" cy="495" r="1" fill="#dfe5ff"/>
+<circle cx="990" cy="250" r="64" fill="#f3f4f8" mask="url(#crescent)"/>
+<circle cx="990" cy="250" r="96" fill="url(#moonglow)"/>
+<text x="84" y="132" font-size="14" font-weight="600" letter-spacing="2" fill="#646a80">MOGHEES BAJWA</text>
+<text x="81" y="220" font-size="70" font-weight="650" letter-spacing="-0.025em" fill="#f3f4f8">Hi, I’m Moghees.</text>
+<text x="84" y="272" font-size="24" fill="#a9afc3">Software engineer in Frankfurt. I build things</text>
+<text x="84" y="306" font-size="24" fill="#a9afc3">with AI: games, films, tools, and this page,</text>
+<text x="84" y="340" font-size="24" fill="#a9afc3">which redesigns itself when you ask.</text>
+<rect x="84.0" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#252a3b" stroke-width="1.5"/>
+<text x="122.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#a9afc3">Paper</text>
+<rect x="171.0" y="384" width="105.2" height="34" rx="17" fill="#f3f4f8" stroke="#f3f4f8" stroke-width="1.5"/>
+<text x="223.6" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#0b0d14">Midnight</text>
+<rect x="286.2" y="384" width="114.6" height="34" rx="17" fill="none" stroke="#252a3b" stroke-width="1.5"/>
+<text x="343.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#a9afc3">Newspaper</text>
+<rect x="410.8" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#252a3b" stroke-width="1.5"/>
+<text x="449.3" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#a9afc3">Berry</text>
+<rect x="497.8" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#252a3b" stroke-width="1.5"/>
+<text x="550.4" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#a9afc3">Terminal</text>
+<rect x="84" y="452" width="650" height="58" rx="29.0" fill="#151a28" stroke="#252a3b" stroke-width="1.5"/>
+<path transform="translate(114 481.0)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#f3f4f8"/>
+<g clip-path="url(#typeclip)">
+<text class="mono" x="142" y="488" font-size="20" fill="#f3f4f8">print it in the morning paper</text>
+<g class="type1">
+<rect x="142" y="464" width="354.0" height="34" fill="#151a28"/>
+<rect class="caret" x="142" y="467" width="2" height="28" fill="#f3f4f8"/>
+</g></g>
+<g class="press1"><rect x="594" y="460" width="128" height="42" rx="21" fill="#f3f4f8"/>
+<text x="658" y="486" text-anchor="middle" font-size="16" font-weight="600" fill="#0b0d14">Restyle</text></g>
+<text x="84" y="566" font-size="14" fill="#646a80">This is how my portfolio works. Try it at moghees.vercel.app</text>
+</g>
+<g class="look t2" font-family="'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif" clip-path="url(#win)">
+<rect x="24" y="20" width="1152" height="580" fill="#f2ead8"/>
+<rect x="24" y="20" width="1152" height="52" fill="#e5dac2"/>
+<rect x="24" y="72" width="1152" height="1" fill="#cdbfa3"/>
+<circle cx="56" cy="46" r="6.5" fill="#b9a98b"/>
+<circle cx="78" cy="46" r="6.5" fill="#b9a98b"/>
+<circle cx="100" cy="46" r="6.5" fill="#b9a98b"/>
+<rect x="450" y="32" width="300" height="28" rx="14" fill="#f2ead8" opacity="0.75"/>
+<text class="sans" x="600" y="51" text-anchor="middle" font-size="14" fill="#6e6352">moghees.vercel.app</text>
+<text x="84" y="118" font-size="26" font-weight="700" letter-spacing="3" fill="#1d1a15">THE MOGHEES TIMES</text>
+<text x="1116" y="116" text-anchor="end" font-size="14" font-style="italic" fill="#4a4337">Frankfurt edition · Price: one prompt</text>
+<rect x="84" y="130" width="1032" height="3" fill="#1d1a15"/>
+<rect x="84" y="137" width="1032" height="1" fill="#1d1a15"/>
+<rect x="814" y="166" width="302" height="236" fill="none" stroke="#1d1a15" stroke-width="1.5"/>
+<circle cx="826.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="944.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="955.6" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="966.4" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="977.2" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="988.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="998.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="176.0" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="944.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="955.6" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="966.4" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="977.2" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="988.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="998.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="186.8" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="197.6" r="2.07" fill="#1d1a15"/>
+<circle cx="944.8" cy="197.6" r="2.12" fill="#1d1a15"/>
+<circle cx="955.6" cy="197.6" r="2.22" fill="#1d1a15"/>
+<circle cx="966.4" cy="197.6" r="2.37" fill="#1d1a15"/>
+<circle cx="977.2" cy="197.6" r="2.56" fill="#1d1a15"/>
+<circle cx="988.0" cy="197.6" r="2.77" fill="#1d1a15"/>
+<circle cx="998.8" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="197.6" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="208.4" r="1.79" fill="#1d1a15"/>
+<circle cx="934.0" cy="208.4" r="1.77" fill="#1d1a15"/>
+<circle cx="944.8" cy="208.4" r="1.83" fill="#1d1a15"/>
+<circle cx="955.6" cy="208.4" r="1.95" fill="#1d1a15"/>
+<circle cx="966.4" cy="208.4" r="2.13" fill="#1d1a15"/>
+<circle cx="977.2" cy="208.4" r="2.34" fill="#1d1a15"/>
+<circle cx="988.0" cy="208.4" r="2.58" fill="#1d1a15"/>
+<circle cx="998.8" cy="208.4" r="2.83" fill="#1d1a15"/>
+<circle cx="1009.6" cy="208.4" r="3.09" fill="#1d1a15"/>
+<circle cx="1020.4" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="208.4" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="219.2" r="1.79" fill="#1d1a15"/>
+<circle cx="912.4" cy="219.2" r="1.61" fill="#1d1a15"/>
+<circle cx="923.2" cy="219.2" r="1.49" fill="#1d1a15"/>
+<circle cx="934.0" cy="219.2" r="1.47" fill="#1d1a15"/>
+<circle cx="944.8" cy="219.2" r="1.55" fill="#1d1a15"/>
+<circle cx="955.6" cy="219.2" r="1.70" fill="#1d1a15"/>
+<circle cx="966.4" cy="219.2" r="1.91" fill="#1d1a15"/>
+<circle cx="977.2" cy="219.2" r="2.15" fill="#1d1a15"/>
+<circle cx="988.0" cy="219.2" r="2.41" fill="#1d1a15"/>
+<circle cx="998.8" cy="219.2" r="2.69" fill="#1d1a15"/>
+<circle cx="1009.6" cy="219.2" r="2.96" fill="#1d1a15"/>
+<circle cx="1020.4" cy="219.2" r="3.25" fill="#1d1a15"/>
+<circle cx="1031.2" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="219.2" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="230.0" r="1.86" fill="#1d1a15"/>
+<circle cx="901.6" cy="230.0" r="1.60" fill="#1d1a15"/>
+<circle cx="912.4" cy="230.0" r="1.36" fill="#1d1a15"/>
+<circle cx="923.2" cy="230.0" r="1.20" fill="#1d1a15"/>
+<circle cx="934.0" cy="230.0" r="1.17" fill="#1d1a15"/>
+<circle cx="944.8" cy="230.0" r="1.28" fill="#1d1a15"/>
+<circle cx="955.6" cy="230.0" r="1.49" fill="#1d1a15"/>
+<circle cx="966.4" cy="230.0" r="1.74" fill="#1d1a15"/>
+<circle cx="977.2" cy="230.0" r="2.01" fill="#1d1a15"/>
+<circle cx="988.0" cy="230.0" r="2.29" fill="#1d1a15"/>
+<circle cx="998.8" cy="230.0" r="2.58" fill="#1d1a15"/>
+<circle cx="1009.6" cy="230.0" r="2.87" fill="#1d1a15"/>
+<circle cx="1020.4" cy="230.0" r="3.17" fill="#1d1a15"/>
+<circle cx="1031.2" cy="230.0" r="3.46" fill="#1d1a15"/>
+<circle cx="1042.0" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="230.0" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="240.8" r="1.75" fill="#1d1a15"/>
+<circle cx="901.6" cy="240.8" r="1.46" fill="#1d1a15"/>
+<circle cx="912.4" cy="240.8" r="1.18" fill="#1d1a15"/>
+<circle cx="923.2" cy="240.8" r="0.94" fill="#1d1a15"/>
+<circle cx="934.0" cy="240.8" r="0.87" fill="#1d1a15"/>
+<circle cx="944.8" cy="240.8" r="1.06" fill="#1d1a15"/>
+<circle cx="955.6" cy="240.8" r="1.34" fill="#1d1a15"/>
+<circle cx="966.4" cy="240.8" r="1.62" fill="#1d1a15"/>
+<circle cx="977.2" cy="240.8" r="1.92" fill="#1d1a15"/>
+<circle cx="988.0" cy="240.8" r="2.22" fill="#1d1a15"/>
+<circle cx="998.8" cy="240.8" r="2.52" fill="#1d1a15"/>
+<circle cx="1009.6" cy="240.8" r="2.82" fill="#1d1a15"/>
+<circle cx="1020.4" cy="240.8" r="3.12" fill="#1d1a15"/>
+<circle cx="1031.2" cy="240.8" r="3.42" fill="#1d1a15"/>
+<circle cx="1042.0" cy="240.8" r="3.72" fill="#1d1a15"/>
+<circle cx="1052.8" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="240.8" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="251.6" r="2.03" fill="#1d1a15"/>
+<circle cx="890.8" cy="251.6" r="1.73" fill="#1d1a15"/>
+<circle cx="901.6" cy="251.6" r="1.42" fill="#1d1a15"/>
+<circle cx="912.4" cy="251.6" r="1.12" fill="#1d1a15"/>
+<circle cx="923.2" cy="251.6" r="0.82" fill="#1d1a15"/>
+<circle cx="934.0" cy="251.6" r="0.70" fill="#1d1a15"/>
+<circle cx="944.8" cy="251.6" r="0.99" fill="#1d1a15"/>
+<circle cx="955.6" cy="251.6" r="1.29" fill="#1d1a15"/>
+<circle cx="966.4" cy="251.6" r="1.59" fill="#1d1a15"/>
+<circle cx="977.2" cy="251.6" r="1.89" fill="#1d1a15"/>
+<circle cx="988.0" cy="251.6" r="2.20" fill="#1d1a15"/>
+<circle cx="998.8" cy="251.6" r="2.50" fill="#1d1a15"/>
+<circle cx="1009.6" cy="251.6" r="2.80" fill="#1d1a15"/>
+<circle cx="1020.4" cy="251.6" r="3.10" fill="#1d1a15"/>
+<circle cx="1031.2" cy="251.6" r="3.41" fill="#1d1a15"/>
+<circle cx="1042.0" cy="251.6" r="3.71" fill="#1d1a15"/>
+<circle cx="1052.8" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="251.6" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="262.4" r="2.07" fill="#1d1a15"/>
+<circle cx="890.8" cy="262.4" r="1.78" fill="#1d1a15"/>
+<circle cx="901.6" cy="262.4" r="1.49" fill="#1d1a15"/>
+<circle cx="912.4" cy="262.4" r="1.23" fill="#1d1a15"/>
+<circle cx="923.2" cy="262.4" r="1.01" fill="#1d1a15"/>
+<circle cx="934.0" cy="262.4" r="0.96" fill="#1d1a15"/>
+<circle cx="944.8" cy="262.4" r="1.12" fill="#1d1a15"/>
+<circle cx="955.6" cy="262.4" r="1.37" fill="#1d1a15"/>
+<circle cx="966.4" cy="262.4" r="1.65" fill="#1d1a15"/>
+<circle cx="977.2" cy="262.4" r="1.94" fill="#1d1a15"/>
+<circle cx="988.0" cy="262.4" r="2.23" fill="#1d1a15"/>
+<circle cx="998.8" cy="262.4" r="2.53" fill="#1d1a15"/>
+<circle cx="1009.6" cy="262.4" r="2.83" fill="#1d1a15"/>
+<circle cx="1020.4" cy="262.4" r="3.13" fill="#1d1a15"/>
+<circle cx="1031.2" cy="262.4" r="3.43" fill="#1d1a15"/>
+<circle cx="1042.0" cy="262.4" r="3.73" fill="#1d1a15"/>
+<circle cx="1052.8" cy="262.4" r="4.03" fill="#1d1a15"/>
+<circle cx="1063.6" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="262.4" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="273.2" r="2.17" fill="#1d1a15"/>
+<circle cx="890.8" cy="273.2" r="1.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="273.2" r="1.65" fill="#1d1a15"/>
+<circle cx="912.4" cy="273.2" r="1.43" fill="#1d1a15"/>
+<circle cx="923.2" cy="273.2" r="1.29" fill="#1d1a15"/>
+<circle cx="934.0" cy="273.2" r="1.26" fill="#1d1a15"/>
+<circle cx="944.8" cy="273.2" r="1.36" fill="#1d1a15"/>
+<circle cx="955.6" cy="273.2" r="1.55" fill="#1d1a15"/>
+<circle cx="966.4" cy="273.2" r="1.79" fill="#1d1a15"/>
+<circle cx="977.2" cy="273.2" r="2.05" fill="#1d1a15"/>
+<circle cx="988.0" cy="273.2" r="2.32" fill="#1d1a15"/>
+<circle cx="998.8" cy="273.2" r="2.61" fill="#1d1a15"/>
+<circle cx="1009.6" cy="273.2" r="2.89" fill="#1d1a15"/>
+<circle cx="1020.4" cy="273.2" r="3.19" fill="#1d1a15"/>
+<circle cx="1031.2" cy="273.2" r="3.48" fill="#1d1a15"/>
+<circle cx="1042.0" cy="273.2" r="3.78" fill="#1d1a15"/>
+<circle cx="1052.8" cy="273.2" r="4.07" fill="#1d1a15"/>
+<circle cx="1063.6" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="273.2" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="284.0" r="2.32" fill="#1d1a15"/>
+<circle cx="890.8" cy="284.0" r="2.07" fill="#1d1a15"/>
+<circle cx="901.6" cy="284.0" r="1.86" fill="#1d1a15"/>
+<circle cx="912.4" cy="284.0" r="1.69" fill="#1d1a15"/>
+<circle cx="923.2" cy="284.0" r="1.58" fill="#1d1a15"/>
+<circle cx="934.0" cy="284.0" r="1.56" fill="#1d1a15"/>
+<circle cx="944.8" cy="284.0" r="1.63" fill="#1d1a15"/>
+<circle cx="955.6" cy="284.0" r="1.78" fill="#1d1a15"/>
+<circle cx="966.4" cy="284.0" r="1.97" fill="#1d1a15"/>
+<circle cx="977.2" cy="284.0" r="2.21" fill="#1d1a15"/>
+<circle cx="988.0" cy="284.0" r="2.46" fill="#1d1a15"/>
+<circle cx="998.8" cy="284.0" r="2.72" fill="#1d1a15"/>
+<circle cx="1009.6" cy="284.0" r="3.00" fill="#1d1a15"/>
+<circle cx="1020.4" cy="284.0" r="3.28" fill="#1d1a15"/>
+<circle cx="1031.2" cy="284.0" r="3.56" fill="#1d1a15"/>
+<circle cx="1042.0" cy="284.0" r="3.85" fill="#1d1a15"/>
+<circle cx="1052.8" cy="284.0" r="4.14" fill="#1d1a15"/>
+<circle cx="1063.6" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="284.0" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="294.8" r="2.50" fill="#1d1a15"/>
+<circle cx="890.8" cy="294.8" r="2.29" fill="#1d1a15"/>
+<circle cx="901.6" cy="294.8" r="2.10" fill="#1d1a15"/>
+<circle cx="912.4" cy="294.8" r="1.96" fill="#1d1a15"/>
+<circle cx="923.2" cy="294.8" r="1.87" fill="#1d1a15"/>
+<circle cx="934.0" cy="294.8" r="1.86" fill="#1d1a15"/>
+<circle cx="944.8" cy="294.8" r="1.91" fill="#1d1a15"/>
+<circle cx="955.6" cy="294.8" r="2.03" fill="#1d1a15"/>
+<circle cx="966.4" cy="294.8" r="2.20" fill="#1d1a15"/>
+<circle cx="977.2" cy="294.8" r="2.40" fill="#1d1a15"/>
+<circle cx="988.0" cy="294.8" r="2.63" fill="#1d1a15"/>
+<circle cx="998.8" cy="294.8" r="2.88" fill="#1d1a15"/>
+<circle cx="1009.6" cy="294.8" r="3.13" fill="#1d1a15"/>
+<circle cx="1020.4" cy="294.8" r="3.40" fill="#1d1a15"/>
+<circle cx="1031.2" cy="294.8" r="3.67" fill="#1d1a15"/>
+<circle cx="1042.0" cy="294.8" r="3.95" fill="#1d1a15"/>
+<circle cx="1052.8" cy="294.8" r="4.23" fill="#1d1a15"/>
+<circle cx="1063.6" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="294.8" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="305.6" r="2.71" fill="#1d1a15"/>
+<circle cx="890.8" cy="305.6" r="2.52" fill="#1d1a15"/>
+<circle cx="901.6" cy="305.6" r="2.36" fill="#1d1a15"/>
+<circle cx="912.4" cy="305.6" r="2.24" fill="#1d1a15"/>
+<circle cx="923.2" cy="305.6" r="2.17" fill="#1d1a15"/>
+<circle cx="934.0" cy="305.6" r="2.16" fill="#1d1a15"/>
+<circle cx="944.8" cy="305.6" r="2.20" fill="#1d1a15"/>
+<circle cx="955.6" cy="305.6" r="2.30" fill="#1d1a15"/>
+<circle cx="966.4" cy="305.6" r="2.45" fill="#1d1a15"/>
+<circle cx="977.2" cy="305.6" r="2.62" fill="#1d1a15"/>
+<circle cx="988.0" cy="305.6" r="2.83" fill="#1d1a15"/>
+<circle cx="998.8" cy="305.6" r="3.06" fill="#1d1a15"/>
+<circle cx="1009.6" cy="305.6" r="3.30" fill="#1d1a15"/>
+<circle cx="1020.4" cy="305.6" r="3.55" fill="#1d1a15"/>
+<circle cx="1031.2" cy="305.6" r="3.81" fill="#1d1a15"/>
+<circle cx="1042.0" cy="305.6" r="4.08" fill="#1d1a15"/>
+<circle cx="1052.8" cy="305.6" r="4.35" fill="#1d1a15"/>
+<circle cx="1063.6" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="305.6" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="316.4" r="2.94" fill="#1d1a15"/>
+<circle cx="890.8" cy="316.4" r="2.77" fill="#1d1a15"/>
+<circle cx="901.6" cy="316.4" r="2.63" fill="#1d1a15"/>
+<circle cx="912.4" cy="316.4" r="2.53" fill="#1d1a15"/>
+<circle cx="923.2" cy="316.4" r="2.47" fill="#1d1a15"/>
+<circle cx="934.0" cy="316.4" r="2.46" fill="#1d1a15"/>
+<circle cx="944.8" cy="316.4" r="2.50" fill="#1d1a15"/>
+<circle cx="955.6" cy="316.4" r="2.58" fill="#1d1a15"/>
+<circle cx="966.4" cy="316.4" r="2.71" fill="#1d1a15"/>
+<circle cx="977.2" cy="316.4" r="2.86" fill="#1d1a15"/>
+<circle cx="988.0" cy="316.4" r="3.05" fill="#1d1a15"/>
+<circle cx="998.8" cy="316.4" r="3.26" fill="#1d1a15"/>
+<circle cx="1009.6" cy="316.4" r="3.48" fill="#1d1a15"/>
+<circle cx="1020.4" cy="316.4" r="3.72" fill="#1d1a15"/>
+<circle cx="1031.2" cy="316.4" r="3.97" fill="#1d1a15"/>
+<circle cx="1042.0" cy="316.4" r="4.22" fill="#1d1a15"/>
+<circle cx="1052.8" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="316.4" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="327.2" r="3.04" fill="#1d1a15"/>
+<circle cx="901.6" cy="327.2" r="2.91" fill="#1d1a15"/>
+<circle cx="912.4" cy="327.2" r="2.82" fill="#1d1a15"/>
+<circle cx="923.2" cy="327.2" r="2.77" fill="#1d1a15"/>
+<circle cx="934.0" cy="327.2" r="2.76" fill="#1d1a15"/>
+<circle cx="944.8" cy="327.2" r="2.80" fill="#1d1a15"/>
+<circle cx="955.6" cy="327.2" r="2.87" fill="#1d1a15"/>
+<circle cx="966.4" cy="327.2" r="2.98" fill="#1d1a15"/>
+<circle cx="977.2" cy="327.2" r="3.12" fill="#1d1a15"/>
+<circle cx="988.0" cy="327.2" r="3.29" fill="#1d1a15"/>
+<circle cx="998.8" cy="327.2" r="3.48" fill="#1d1a15"/>
+<circle cx="1009.6" cy="327.2" r="3.68" fill="#1d1a15"/>
+<circle cx="1020.4" cy="327.2" r="3.91" fill="#1d1a15"/>
+<circle cx="1031.2" cy="327.2" r="4.14" fill="#1d1a15"/>
+<circle cx="1042.0" cy="327.2" r="4.39" fill="#1d1a15"/>
+<circle cx="1052.8" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="327.2" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="338.0" r="3.31" fill="#1d1a15"/>
+<circle cx="901.6" cy="338.0" r="3.20" fill="#1d1a15"/>
+<circle cx="912.4" cy="338.0" r="3.12" fill="#1d1a15"/>
+<circle cx="923.2" cy="338.0" r="3.07" fill="#1d1a15"/>
+<circle cx="934.0" cy="338.0" r="3.07" fill="#1d1a15"/>
+<circle cx="944.8" cy="338.0" r="3.09" fill="#1d1a15"/>
+<circle cx="955.6" cy="338.0" r="3.16" fill="#1d1a15"/>
+<circle cx="966.4" cy="338.0" r="3.26" fill="#1d1a15"/>
+<circle cx="977.2" cy="338.0" r="3.38" fill="#1d1a15"/>
+<circle cx="988.0" cy="338.0" r="3.54" fill="#1d1a15"/>
+<circle cx="998.8" cy="338.0" r="3.71" fill="#1d1a15"/>
+<circle cx="1009.6" cy="338.0" r="3.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="338.0" r="4.11" fill="#1d1a15"/>
+<circle cx="1031.2" cy="338.0" r="4.33" fill="#1d1a15"/>
+<circle cx="1042.0" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="338.0" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="348.8" r="3.49" fill="#1d1a15"/>
+<circle cx="912.4" cy="348.8" r="3.41" fill="#1d1a15"/>
+<circle cx="923.2" cy="348.8" r="3.38" fill="#1d1a15"/>
+<circle cx="934.0" cy="348.8" r="3.37" fill="#1d1a15"/>
+<circle cx="944.8" cy="348.8" r="3.39" fill="#1d1a15"/>
+<circle cx="955.6" cy="348.8" r="3.45" fill="#1d1a15"/>
+<circle cx="966.4" cy="348.8" r="3.54" fill="#1d1a15"/>
+<circle cx="977.2" cy="348.8" r="3.65" fill="#1d1a15"/>
+<circle cx="988.0" cy="348.8" r="3.79" fill="#1d1a15"/>
+<circle cx="998.8" cy="348.8" r="3.96" fill="#1d1a15"/>
+<circle cx="1009.6" cy="348.8" r="4.14" fill="#1d1a15"/>
+<circle cx="1020.4" cy="348.8" r="4.33" fill="#1d1a15"/>
+<circle cx="1031.2" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="348.8" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="359.6" r="3.68" fill="#1d1a15"/>
+<circle cx="934.0" cy="359.6" r="3.67" fill="#1d1a15"/>
+<circle cx="944.8" cy="359.6" r="3.69" fill="#1d1a15"/>
+<circle cx="955.6" cy="359.6" r="3.75" fill="#1d1a15"/>
+<circle cx="966.4" cy="359.6" r="3.82" fill="#1d1a15"/>
+<circle cx="977.2" cy="359.6" r="3.93" fill="#1d1a15"/>
+<circle cx="988.0" cy="359.6" r="4.06" fill="#1d1a15"/>
+<circle cx="998.8" cy="359.6" r="4.21" fill="#1d1a15"/>
+<circle cx="1009.6" cy="359.6" r="4.38" fill="#1d1a15"/>
+<circle cx="1020.4" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="359.6" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="370.4" r="3.97" fill="#1d1a15"/>
+<circle cx="944.8" cy="370.4" r="3.99" fill="#1d1a15"/>
+<circle cx="955.6" cy="370.4" r="4.04" fill="#1d1a15"/>
+<circle cx="966.4" cy="370.4" r="4.11" fill="#1d1a15"/>
+<circle cx="977.2" cy="370.4" r="4.21" fill="#1d1a15"/>
+<circle cx="988.0" cy="370.4" r="4.33" fill="#1d1a15"/>
+<circle cx="998.8" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="370.4" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="944.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="955.6" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="966.4" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="977.2" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="988.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="998.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="381.2" r="0.90" fill="#1d1a15"/>
+<circle cx="826.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="836.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="847.6" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="858.4" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="869.2" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="880.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="890.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="901.6" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="912.4" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="923.2" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="934.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="944.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="955.6" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="966.4" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="977.2" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="988.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="998.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1009.6" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1020.4" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1031.2" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1042.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1052.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1063.6" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1074.4" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1085.2" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1096.0" cy="392.0" r="0.90" fill="#1d1a15"/>
+<circle cx="1106.8" cy="392.0" r="0.90" fill="#1d1a15"/>
+<text x="814" y="428" font-size="15" font-style="italic" fill="#4a4337">Fig. 1: Local page restyles itself, readers stunned.</text>
+<rect x="790" y="166" width="1" height="400" fill="#cdbfa3"/>
+<text x="81" y="250" font-size="72" font-weight="700" letter-spacing="-0.025em" fill="#1d1a15">Hi, I’m Moghees.</text>
+<text x="84" y="302" font-size="24" fill="#4a4337">Software engineer in Frankfurt. I build things</text>
+<text x="84" y="336" font-size="24" fill="#4a4337">with AI: games, films, tools, and this page,</text>
+<text x="84" y="370" font-size="24" fill="#4a4337">which redesigns itself when you ask.</text>
+<rect x="84.0" y="396" width="77.0" height="34" rx="17" fill="none" stroke="#cdbfa3" stroke-width="1.5"/>
+<text x="122.5" y="418" text-anchor="middle" font-size="15" font-weight="500" fill="#4a4337">Paper</text>
+<rect x="171.0" y="396" width="105.2" height="34" rx="17" fill="none" stroke="#cdbfa3" stroke-width="1.5"/>
+<text x="223.6" y="418" text-anchor="middle" font-size="15" font-weight="500" fill="#4a4337">Midnight</text>
+<rect x="286.2" y="396" width="114.6" height="34" rx="17" fill="#1d1a15" stroke="#1d1a15" stroke-width="1.5"/>
+<text x="343.5" y="418" text-anchor="middle" font-size="15" font-weight="500" fill="#f2ead8">Newspaper</text>
+<rect x="410.8" y="396" width="77.0" height="34" rx="17" fill="none" stroke="#cdbfa3" stroke-width="1.5"/>
+<text x="449.3" y="418" text-anchor="middle" font-size="15" font-weight="500" fill="#4a4337">Berry</text>
+<rect x="497.8" y="396" width="105.2" height="34" rx="17" fill="none" stroke="#cdbfa3" stroke-width="1.5"/>
+<text x="550.4" y="418" text-anchor="middle" font-size="15" font-weight="500" fill="#4a4337">Terminal</text>
+<rect x="84" y="452" width="650" height="58" rx="29.0" fill="#ebe1ca" stroke="#cdbfa3" stroke-width="1.5"/>
+<path transform="translate(114 481.0)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#1d1a15"/>
+<g clip-path="url(#typeclip)">
+<text class="mono" x="142" y="488" font-size="20" fill="#1d1a15">now make it cute</text>
+<g class="type2">
+<rect x="142" y="464" width="198.0" height="34" fill="#ebe1ca"/>
+<rect class="caret" x="142" y="467" width="2" height="28" fill="#1d1a15"/>
+</g></g>
+<g class="press2"><rect x="594" y="460" width="128" height="42" rx="21" fill="#1d1a15"/>
+<text x="658" y="486" text-anchor="middle" font-size="16" font-weight="600" fill="#f2ead8">Restyle</text></g>
+<text x="84" y="566" font-size="14" fill="#7d7260">This is how my portfolio works. Try it at moghees.vercel.app</text>
+</g>
+<g class="look t3" font-family="ui-rounded, 'SF Pro Rounded', 'Arial Rounded MT Bold', Nunito, 'Varela Round', system-ui, sans-serif" clip-path="url(#win)">
+<rect x="24" y="20" width="1152" height="580" fill="#ffe6ef"/>
+<rect x="24" y="20" width="1152" height="52" fill="#ffd4e3"/>
+<rect x="24" y="72" width="1152" height="1" fill="#ffc4d9"/>
+<circle cx="56" cy="46" r="6.5" fill="#ff8fb5"/>
+<circle cx="78" cy="46" r="6.5" fill="#ffb3cd"/>
+<circle cx="100" cy="46" r="6.5" fill="#ffd0e0"/>
+<rect x="450" y="32" width="300" height="28" rx="14" fill="#ffe6ef" opacity="0.75"/>
+<text class="sans" x="600" y="51" text-anchor="middle" font-size="14" fill="#b0567d">moghees.vercel.app</text>
+<g transform="translate(1070 497) scale(1.44)"><path class="float" style="animation-delay:-1.42s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff7aa8"/></g>
+<g transform="translate(810 269) scale(1.52)"><path class="float" style="animation-delay:-0.77s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ffb3cd"/></g>
+<g transform="translate(1000 370) scale(2.31)"><path class="float" style="animation-delay:-3.82s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ffb3cd"/></g>
+<g transform="translate(920 331) scale(1.44)"><path class="float" style="animation-delay:-1.35s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff8fb5"/></g>
+<g transform="translate(959 575) scale(2.02)"><path class="float" style="animation-delay:-1.92s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff5c93"/></g>
+<g transform="translate(1015 516) scale(1.23)"><path class="float" style="animation-delay:-3.64s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff5c93"/></g>
+<g transform="translate(1058 500) scale(1.82)"><path class="float" style="animation-delay:-1.74s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff8fb5"/></g>
+<g transform="translate(1010 288) scale(2.52)"><path class="float" style="animation-delay:-1.85s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff7aa8"/></g>
+<g transform="translate(1045 287) scale(1.34)"><path class="float" style="animation-delay:-0.11s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff8fb5"/></g>
+<g transform="translate(995 409) scale(2.08)"><path class="float" style="animation-delay:-2.63s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff7aa8"/></g>
+<g transform="translate(916 436) scale(1.30)"><path class="float" style="animation-delay:-3.20s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff5c93"/></g>
+<g transform="translate(1040 293) scale(2.22)"><path class="float" style="animation-delay:-1.74s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ff8fb5"/></g>
+<g transform="translate(1088 524) scale(1.42)"><path class="float" style="animation-delay:-0.85s" d="M0 6 C-12 -4 -6 -14 0 -7 C6 -14 12 -4 0 6Z" fill="#ffb3cd"/></g>
+<path class="twinkle" style="animation-delay:1.50s" transform="translate(860 170)" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#ff5c93"/>
+<path class="twinkle" style="animation-delay:2.29s" transform="translate(1090 230)" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#ff5c93"/>
+<path class="twinkle" style="animation-delay:0.98s" transform="translate(930 470)" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#ff5c93"/>
+<path class="twinkle" style="animation-delay:1.63s" transform="translate(1120 520)" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#ff5c93"/>
+<path class="twinkle" style="animation-delay:2.50s" transform="translate(800 300)" d="M0 -9 L2.2 -2.2 L9 0 L2.2 2.2 L0 9 L-2.2 2.2 L-9 0 L-2.2 -2.2Z" fill="#ff5c93"/>
+<text x="84" y="132" font-size="14" font-weight="600" letter-spacing="2" fill="#c27499">MOGHEES BAJWA ♡</text>
+<text x="81" y="220" font-size="68" font-weight="700" letter-spacing="-0.025em" fill="#5b1838">Hi, I’m Moghees.</text>
+<text x="84" y="272" font-size="24" fill="#8e3d63">Software engineer in Frankfurt. I build things</text>
+<text x="84" y="306" font-size="24" fill="#8e3d63">with AI: games, films, tools, and this page,</text>
+<text x="84" y="340" font-size="24" fill="#8e3d63">which redesigns itself when you ask.</text>
+<rect x="84.0" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#ffc4d9" stroke-width="1.5"/>
+<text x="122.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#8e3d63">Paper</text>
+<rect x="171.0" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#ffc4d9" stroke-width="1.5"/>
+<text x="223.6" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#8e3d63">Midnight</text>
+<rect x="286.2" y="384" width="114.6" height="34" rx="17" fill="none" stroke="#ffc4d9" stroke-width="1.5"/>
+<text x="343.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#8e3d63">Newspaper</text>
+<rect x="410.8" y="384" width="77.0" height="34" rx="17" fill="#5b1838" stroke="#5b1838" stroke-width="1.5"/>
+<text x="449.3" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#ffe6ef">Berry</text>
+<rect x="497.8" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#ffc4d9" stroke-width="1.5"/>
+<text x="550.4" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#8e3d63">Terminal</text>
+<rect x="84" y="452" width="650" height="58" rx="29.0" fill="#fff4f8" stroke="#ffc4d9" stroke-width="1.5"/>
+<path transform="translate(114 481.0)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#ff5c93"/>
+<g clip-path="url(#typeclip)">
+<text class="mono" x="142" y="488" font-size="20" fill="#5b1838">hacker mode</text>
+<g class="type3">
+<rect x="142" y="464" width="138.0" height="34" fill="#fff4f8"/>
+<rect class="caret" x="142" y="467" width="2" height="28" fill="#5b1838"/>
+</g></g>
+<g class="press3"><rect x="594" y="460" width="128" height="42" rx="21" fill="#ff5c93"/>
+<text x="658" y="486" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">Restyle</text></g>
+<text x="84" y="566" font-size="14" fill="#c27499">This is how my portfolio works. Try it at moghees.vercel.app</text>
+</g>
+<g class="look t4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" clip-path="url(#win)">
+<rect x="24" y="20" width="1152" height="580" fill="#050b07"/>
+<rect x="24" y="20" width="1152" height="52" fill="#0b170e"/>
+<rect x="24" y="72" width="1152" height="1" fill="#143522"/>
+<circle cx="56" cy="46" r="6.5" fill="#1f5a33"/>
+<circle cx="78" cy="46" r="6.5" fill="#1f5a33"/>
+<circle cx="100" cy="46" r="6.5" fill="#1f5a33"/>
+<rect x="450" y="32" width="300" height="28" rx="14" fill="#050b07" opacity="0.75"/>
+<text class="sans" x="600" y="51" text-anchor="middle" font-size="14" fill="#3f8a55">moghees.vercel.app</text>
+<rect x="24" y="72" width="1152" height="528" fill="url(#scan)"/>
+<text class="mono log" style="animation-delay:-2.85s" x="804" y="196" font-size="18" fill="#7dff9e">$ cutelet "hacker mode"</text>
+<text class="mono log" style="animation-delay:-2.73s" x="804" y="230" font-size="18" fill="#4fd27a">› theme    terminal</text>
+<text class="mono log" style="animation-delay:-2.61s" x="804" y="264" font-size="18" fill="#4fd27a">› font     mono</text>
+<text class="mono log" style="animation-delay:-2.49s" x="804" y="298" font-size="18" fill="#4fd27a">› motion   still</text>
+<text class="mono log" style="animation-delay:-2.37s" x="804" y="332" font-size="18" fill="#7dff9e">✓ applied in 1.3s</text>
+<rect class="caret" x="804" y="350" width="11" height="20" fill="#7dff9e"/>
+<text x="84" y="132" font-size="14" font-weight="600" letter-spacing="2" fill="#2f7a46">moghees@frankfurt:~$ whoami</text>
+<text x="81" y="220" font-size="56" font-weight="700" letter-spacing="-0.01em" fill="#7dff9e">Hi, I’m Moghees.</text>
+<text x="84" y="272" font-size="20" fill="#4fd27a">Software engineer in Frankfurt. I build things</text>
+<text x="84" y="306" font-size="20" fill="#4fd27a">with AI: games, films, tools, and this page,</text>
+<text x="84" y="340" font-size="20" fill="#4fd27a">which redesigns itself when you ask.</text>
+<rect x="84.0" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#143522" stroke-width="1.5"/>
+<text x="122.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#4fd27a">Paper</text>
+<rect x="171.0" y="384" width="105.2" height="34" rx="17" fill="none" stroke="#143522" stroke-width="1.5"/>
+<text x="223.6" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#4fd27a">Midnight</text>
+<rect x="286.2" y="384" width="114.6" height="34" rx="17" fill="none" stroke="#143522" stroke-width="1.5"/>
+<text x="343.5" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#4fd27a">Newspaper</text>
+<rect x="410.8" y="384" width="77.0" height="34" rx="17" fill="none" stroke="#143522" stroke-width="1.5"/>
+<text x="449.3" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#4fd27a">Berry</text>
+<rect x="497.8" y="384" width="105.2" height="34" rx="17" fill="#7dff9e" stroke="#7dff9e" stroke-width="1.5"/>
+<text x="550.4" y="406" text-anchor="middle" font-size="15" font-weight="500" fill="#050b07">Terminal</text>
+<rect x="84" y="452" width="650" height="58" rx="29.0" fill="#0a170e" stroke="#143522" stroke-width="1.5"/>
+<path transform="translate(114 481.0)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#7dff9e"/>
+<g clip-path="url(#typeclip)">
+<text class="mono" x="142" y="488" font-size="20" fill="#7dff9e">back to clean white</text>
+<g class="type4">
+<rect x="142" y="464" width="234.0" height="34" fill="#0a170e"/>
+<rect class="caret" x="142" y="467" width="2" height="28" fill="#7dff9e"/>
+</g></g>
+<g class="press4"><rect x="594" y="460" width="128" height="42" rx="21" fill="#7dff9e"/>
+<text x="658" y="486" text-anchor="middle" font-size="16" font-weight="600" fill="#050b07">Restyle</text></g>
+<text x="84" y="566" font-size="14" fill="#2f7a46">This is how my portfolio works. Try it at moghees.vercel.app</text>
+</g>
+<rect x="24.5" y="20.5" width="1151" height="579" rx="20" fill="none" stroke="#808080" stroke-opacity=".28"/>
+</svg>
